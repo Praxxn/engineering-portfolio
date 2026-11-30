@@ -27,3 +27,8 @@ python train.py --epochs 14 --out reproduced
 The script generates the checkpoint, metrics, training log and example predictions. The original binary checkpoint is in the local application ZIP, not uploaded here. No 100-hour engagement has been performed.
 
 [Training code](train.py) · [Recorded epoch metrics](training_log.csv)
+
+## Further evidence
+
+- [Verified reproduction and fresh checkpoint](REPRODUCTION.md)
+- [Pretrained SmolVLM LoRA experiment (execution pending)](PRETRAINED_VLM.md)
