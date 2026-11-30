@@ -39,3 +39,7 @@ This is my engineering approach; it does not imply that every practice has alrea
 ## Evidence and scope
 
 These case studies summarize my own project work. Some products are still in development, and local builds are not equivalent to public releases. The repository is a public portfolio, not an open-source release of my commercial products. Private application code, credentials and customer information are intentionally excluded. Technical demonstrations and further evidence can be discussed separately.
+
+## Multimodal AI reference experiment
+
+[PyTorch visual-question-answering case study](multimodal-ai/README.md) — AI-assisted synthetic-data reference run with training code and recorded metrics. This is a learning demonstration, not independently completed professional LLM training.
